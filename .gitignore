@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------
+# Protected content: NEVER commit game images, BIOS or commercial
+# executables. Keep them in a private folder outside this repo.
+# ---------------------------------------------------------------
+
+# Local private area (if you insist on keeping things inside the tree)
+private/
+**/private/
+
+# Disc images and compressed images
+*.iso
+*.bin
+*.cue
+*.img
+*.mdf
+*.mds
+*.nrg
+*.cso
+*.zso
+*.chd
+*.gz
+*.7z
+*.zip
+*.rar
+
+# PS2 BIOS / firmware dumps
+*.rom0
+*.rom1
+*.rom2
+*.erom
+*.nvm
+*.mec
+
+# PS2 boot executables (named after the disc serial, e.g. SCES_524.12)
+SCES_*
+SLES_*
+SCUS_*
+SLUS_*
+SCPS_*
+SLPS_*
+SLPM_*
+SCAJ_*
+SCKA_*
+
+# Generic executables / ELF binaries.
+# Self-built test binaries may be added explicitly with `git add -f`.
+*.elf
+*.irx
+
+# Memory dumps, emulator states and memory cards
+*.dmp
+*.dump
+*.p2s
+*.ps2
+*.mcd
+
+# Ghidra projects (may embed proprietary code). Prefer keeping them outside the repo.
+*.gpr
+*.rep/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Build output
+build/
+out/
